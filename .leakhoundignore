@@ -1,0 +1,9 @@
+# Paths this repository scans past when it runs leakhound on itself.
+# tests build their fake secrets at runtime, but keep the suite out of the way
+# so a future fixture cannot make CI red for the wrong reason.
+tests/
+
+# Packaging noise
+*.egg-info/
+build/
+dist/
